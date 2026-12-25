@@ -1,0 +1,7 @@
+{
+  "name": "Spotify Wrapped",
+  "dataColors": ["#1DB954", "#1ED760", "#535353", "#B3B3B3", "#FFFFFF"],
+  "background": "#121212",
+  "foreground": "#FFFFFF",
+  "tableAccent": "#1DB954"
+}
